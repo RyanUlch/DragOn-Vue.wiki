@@ -24,7 +24,7 @@ Tip: \<DropOn>'s can have multiple dragOnTypes (supplied as array). This is usef
 ### Usage:  
 Creates a non-styled div element meant to contain \<DragOn> Elements, you can pass class attribute to style the container.
 
-### Implemented Example
+### Implemented Example:
 ```
 <template>
 <div>
