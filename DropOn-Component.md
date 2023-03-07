@@ -21,10 +21,10 @@ A unique identifier given to <DropOn> to differentiate containers with the same 
 
 Tip: \<DropOn>'s can have multiple dragOnTypes (supplied as array). This is useful if a specific \<DropOn> needs to be able to contain different types of \<DragOn> elements.
 
-### Usage:  
+## Usage:  
 Creates a non-styled div element meant to contain \<DragOn> Elements, you can pass class attribute to style the container.
 
-### Implemented Example:
+## Implemented Example:
 ```
 <template>
 <div>
